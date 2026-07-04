@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.Header{
+     background-color: black;
+    color: white;
+    padding: 30px;
+     text-align: center;
+}
+nav{
+    display: inline-block;
+}
+
+.title1{
+    color: gray;
+    margin-top: 10px;
+    display: inline-block;
+}
+.title1:hover{
+    color: white;
+    cursor: pointer;
+
+}
+.title2{
+    color: gray;
+    margin-top: 10px;
+    display: inline-block;
+}
+.title2:hover{
+    color: white;
+    cursor: pointer;
+
+}
+.title3{
+    color: gray;
+    margin-top: 10px;
+    display: inline-block;
+}
+.title3:hover{
+    color: white;
+    cursor: pointer;
+
+}
+img{
+    height: 220px;
+    width: 220px;
+}
+.image1{
+    margin-top: 50px;  
+ border-color: black;
+ border-width: 4px;
+ border-style: solid;
+ display: inline-block;
+ width: 220px;
+ margin-left: 8px;
+}
+.menus{
+    text-align: center;
+}
+nav{
+    background-color: black;
+    color: white;
+    padding: 5px;
+}
+nav:hover{
+    cursor: pointer;
+    color: grey;
+
+}
+
+.contact{
+    background-color: black;
+    padding: 100px;
+    margin-top: 30px;
+   
+}
+.details{
+     color: white;
+    text-align: center;
+    margin-top: -90px;
+}
+.reg{
+    color: white;
+    padding: 3px;
+}
+.send{
+    background-color: yellow;
+    padding: 10px;
+    display: inline-block;
+    height: 50%;
+    width: 50%;
+}
+
+.send:hover{
+    cursor:pointer
+}
